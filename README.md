@@ -1,4 +1,4 @@
-# Devanta.Tech
+# Recruitment Drive
 
 Next.js (App Router) + Tailwind + Supabase (Postgres, Auth) + Upstash Redis, deployed on Vercel.
 
@@ -42,4 +42,3 @@ Next.js (App Router) + Tailwind + Supabase (Postgres, Auth) + Upstash Redis, dep
 5. Create the first admin: `npm run create-admin -- admin@example.com 'StrongPassword123'`
 6. Smoke test: create a drive with one or more domains starting in about 5 minutes, register students in those domains, add 3 questions per domain,
    take and submit the exam, watch the live leaderboard, download the export.
-"# devanta_drive" 

@@ -1,4 +1,4 @@
--- Devanta.Tech schema (BRD section 14) --
+-- Recruitment Drive schema (BRD section 14) --
 
 create table public.colleges (
   id          uuid primary key default gen_random_uuid(),

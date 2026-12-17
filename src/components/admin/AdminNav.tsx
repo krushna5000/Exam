@@ -26,9 +26,9 @@ export default function AdminNav({ email }: { email: string }) {
         <div className="flex items-center gap-8">
           <Link href="/admin" className="flex items-center gap-2.5">
             <img
-              src="/company/devanta-logo.svg"
-              alt="Devanta.Tech"
-              className="h-5 w-auto object-contain"
+              src="/company/logo.png"
+              alt="Krushna Kakde"
+              className="h-10 w-auto object-contain"
             />
             <span className="hidden border-l border-border pl-2.5 text-xs font-medium text-muted-foreground sm:inline">
               Admin

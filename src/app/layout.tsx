@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Devanta.Tech Recruitment",
+  title: "Recruitment Drive",
   description: "Campus recruitment and online assessment platform",
 };
 

@@ -45,9 +45,9 @@ export default function LoginForm({ portal }: { portal: "student" | "admin" }) {
       <div className="w-full max-w-sm space-y-6">
         <div className="flex flex-col items-center text-center">
           <img
-            src="/company/devanta-logo.svg"
-            alt="Devanta.Tech"
-            className="mb-3 h-7 w-auto object-contain"
+            src="/company/logo.png"
+            alt="Krushna Kakde"
+            className="mb-2 h-28 w-auto object-contain"
           />
           <p className="text-sm text-muted-foreground">Campus recruitment &amp; assessment platform</p>
         </div>
@@ -75,7 +75,7 @@ export default function LoginForm({ portal }: { portal: "student" | "admin" }) {
                   type="email"
                   required
                   autoComplete="username"
-                  placeholder={portal === "admin" ? "admin@devanta.tech" : "student@college.edu"}
+                  placeholder={portal === "admin" ? "admin@example.com" : "student@college.edu"}
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                 />

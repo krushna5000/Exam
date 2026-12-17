@@ -58,7 +58,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ driveId:
     return new Response((await wb.xlsx.writeBuffer()) as ArrayBuffer, {
       headers: {
         "Content-Type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        "Content-Disposition": `attachment; filename="devanta-top-${top}-${slug}${suffix}.xlsx"`,
+        "Content-Disposition": `attachment; filename="drive-top-${top}-${slug}${suffix}.xlsx"`,
       },
     });
   } catch (e) { return handleError(e); }
